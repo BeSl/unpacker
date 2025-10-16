@@ -1,4 +1,6 @@
-package com.yourcompany.v8unpack.service;
+package com.besl.v8unpack.service;
+
+import com.besl.v8unpack.util.FileUtils;
 
 import java.io.IOException;
 
@@ -47,13 +49,13 @@ public class DeflateService {
      */
     public void deflateFile(String inputFilePath, String outputFilePath) throws IOException {
         // Читаем данные из файла
-        byte[] data = com.yourcompany.v8unpack.util.FileUtils.readFileToByteArray(inputFilePath);
+        byte[] data = FileUtils.readFileToByteArray(inputFilePath);
         
         // Сжимаем данные
         byte[] compressedData = deflate(data);
         
         // Записываем сжатые данные в файл
-        com.yourcompany.v8unpack.util.FileUtils.writeByteArrayToFile(outputFilePath, compressedData);
+        FileUtils.writeByteArrayToFile(outputFilePath, compressedData);
     }
     
     /**
@@ -65,12 +67,12 @@ public class DeflateService {
      */
     public void deflateFile(String inputFilePath, String outputFilePath, int compressionLevel) throws IOException {
         // Читаем данные из файла
-        byte[] data = com.yourcompany.v8unpack.util.FileUtils.readFileToByteArray(inputFilePath);
+        byte[] data = FileUtils.readFileToByteArray(inputFilePath);
         
         // Сжимаем данные
         byte[] compressedData = deflate(data, compressionLevel);
         
         // Записываем сжатые данные в файл
-        com.yourcompany.v8unpack.util.FileUtils.writeByteArrayToFile(outputFilePath, compressedData);
+        FileUtils.writeByteArrayToFile(outputFilePath, compressedData);
     }
 }

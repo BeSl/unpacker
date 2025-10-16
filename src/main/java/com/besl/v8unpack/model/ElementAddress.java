@@ -1,4 +1,4 @@
-package com.yourcompany.v8unpack.model;
+package com.besl.v8unpack.model;
 
 /**
  * Представление адреса элемента файла 1С:Предприятия

@@ -1,4 +1,4 @@
-package com.yourcompany.v8unpack.model;
+package com.besl.v8unpack.model;
 
 /**
  * Представление заголовка блока данных файла 1С:Предприятия

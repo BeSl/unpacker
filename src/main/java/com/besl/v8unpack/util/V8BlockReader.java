@@ -1,7 +1,7 @@
-package com.yourcompany.v8unpack.util;
+package com.besl.v8unpack.util;
 
-import com.yourcompany.v8unpack.model.BlockHeader;
-import com.yourcompany.v8unpack.model.FileHeader;
+import com.besl.v8unpack.model.BlockHeader;
+import com.besl.v8unpack.model.FileHeader;
 
 public final class V8BlockReader {
 

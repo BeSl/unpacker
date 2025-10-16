@@ -1,8 +1,9 @@
-package com.yourcompany.v8unpack.service;
+package com.besl.v8unpack.service;
 
-import com.yourcompany.v8unpack.model.*;
-import com.yourcompany.v8unpack.util.FileUtils;
-import com.yourcompany.v8unpack.util.MemoryUtils;
+import com.besl.v8unpack.util.V8BlockReader;
+import com.besl.v8unpack.model.*;
+import com.besl.v8unpack.util.FileUtils;
+import com.besl.v8unpack.util.MemoryUtils;
 
 import java.io.IOException;
 import java.util.ArrayList;
@@ -235,7 +236,7 @@ public class ParseService {
         // Читаем заголовок элемента по алгоритму V8: ReadBlockData
         int headerAddr = addr.getElemHeaderAddr();
         if (headerAddr >= 0 && headerAddr < data.length) {
-            byte[] headerData = com.yourcompany.v8unpack.util.V8BlockReader.readBlockData(data, headerAddr);
+            byte[] headerData = V8BlockReader.readBlockData(data, headerAddr);
             element.setHeader(headerData);
         }
             
@@ -244,7 +245,7 @@ public class ParseService {
         if (dataAddr == FileHeader.FF_SIGNATURE) {
             element.setData(new byte[0]);
         } else if (dataAddr >= 0 && dataAddr < data.length) {
-            byte[] elemData = com.yourcompany.v8unpack.util.V8BlockReader.readBlockData(data, dataAddr);
+            byte[] elemData = V8BlockReader.readBlockData(data, dataAddr);
             element.setData(elemData);
         }
             

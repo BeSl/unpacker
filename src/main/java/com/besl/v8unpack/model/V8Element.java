@@ -1,4 +1,4 @@
-package com.yourcompany.v8unpack.model;
+package com.besl.v8unpack.model;
 
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;

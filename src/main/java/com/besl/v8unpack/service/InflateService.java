@@ -1,4 +1,4 @@
-package com.yourcompany.v8unpack.service;
+package com.besl.v8unpack.service;
 
 import java.io.IOException;
 import java.util.zip.DataFormatException;
@@ -51,12 +51,12 @@ public class InflateService {
      */
     public void inflateFile(String inputFilePath, String outputFilePath) throws IOException, DataFormatException {
         // Читаем сжатые данные из файла
-        byte[] compressedData = com.yourcompany.v8unpack.util.FileUtils.readFileToByteArray(inputFilePath);
+        byte[] compressedData = com.besl.v8unpack.util.FileUtils.readFileToByteArray(inputFilePath);
         
         // Распаковываем данные
         byte[] uncompressedData = inflate(compressedData);
         
         // Записываем распакованные данные в файл
-        com.yourcompany.v8unpack.util.FileUtils.writeByteArrayToFile(outputFilePath, uncompressedData);
+        com.besl.v8unpack.util.FileUtils.writeByteArrayToFile(outputFilePath, uncompressedData);
     }
 }

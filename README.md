@@ -74,7 +74,7 @@ src/
 ├── main/
 │   └── java/
 │       └── com/
-│           └── yourcompany/
+│           └── besl/
 │               └── v8unpack/
 │                   ├── model/          # Модельные классы
 │                   ├── service/        # Сервисные классы
@@ -85,7 +85,3 @@ src/
 ## Лицензия
 
 MIT License
-
-## Автор
-
-Copyright (c) 2025 YourCompany
